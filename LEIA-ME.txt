@@ -1,0 +1,15 @@
+MEU FINANCEIRO — PWA
+
+Arquivos:
+- index.html: aplicativo
+- manifest.webmanifest: identidade e instalação
+- sw.js: cache para uso offline depois do primeiro acesso
+- icons/: ícones do aplicativo
+
+PUBLICAÇÃO:
+Envie TODO o conteúdo desta pasta para uma hospedagem HTTPS estática.
+Depois abra o endereço HTTPS no Chrome do Android e use:
+Menu ⋮ > Instalar app (ou Adicionar à tela inicial).
+
+PRIVACIDADE:
+Os registros ficam no armazenamento local do navegador deste aparelho. A hospedagem entrega apenas os arquivos do app. Exporte backups regularmente.
